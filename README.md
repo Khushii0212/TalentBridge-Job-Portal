@@ -1,23 +1,23 @@
-# TalentBridge: Full-Stack Job Portal
+🌐** TalentBridge | Professional Career Connector**
 
 
 
-> A full-stack MERN (MongoDB, Express, React, Node.js) web application designed to connect students with recruiters. This dual-role platform provides a complete pipeline for posting, searching, and managing internship applications.
+> TalentBridge is a sophisticated Full-Stack (MERN) web application engineered to bridge the gap between ambitious students and top-tier recruiters. Built with scalability and security in mind, this platform offers a seamless experience for managing the entire hiring pipeline.
 
 ---
 
-## 🚀 Core Features
+## 💎 Project Highlights
 
-This application is split into two main user roles, each with its own set of features:
+This application features a dual-dashboard architecture tailored for high efficiency:
 
-### 🎓 For Students
+### 🎓 Candidate Ecosystem (Students)
 * **Secure Authentication:** Create an account and log in securely using a JWT-based system.
-* **Profile Management:** Build and update your personal profile with skills, education, and contact info.
-* **Cloud Resume Upload:** Upload your resume (PDF/DOCX) directly to the cloud via Cloudinary.
-* **Job Search & Apply:** Search and filter for available internships and apply with one click.
-* **Application Tracking:** View the real-time status of all your applications (Applied, Pending, Rejected, Accepted).
+* **Dynamic Professional Profiles:** Build a comprehensive digital identity showcasing skills, education, and contact details.
+* **Cloud-Integrated Resumes:** Seamlessly upload and host resumes (PDF/DOCX) using Cloudinary for global accessibility.
+* **Intelligent Job Discovery:** Browse, filter, and apply for opportunities with a single click.
+* **Real-Time Lifecycle Tracking:** Monitor application statuses (Applied, Under Review, Shortlisted, or Rejected) as recruiters process them.
 
-### 👔 For Recruiters
+### 💼 Talent Acquisition Panel (Recruiters)
 * **Secure Authentication:** Separate, secure login and registration for company accounts.
 * **Job Posting:** Post new internship opportunities with details like title, salary, location, and required skills.
 * **Applicant Management:** View a dashboard of all students who have applied to your jobs.
