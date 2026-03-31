@@ -26,9 +26,9 @@ This application features a dual-dashboard architecture tailored for high effici
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️  Modern Tech Stack
 
-This project uses a modern, full-stack JavaScript architecture.
+I developed this platform using industry-standard tools to ensure high performance and maintainability:
 
 | Category | Technology |
 | :--- | :--- |
